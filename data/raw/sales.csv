@@ -1,0 +1,11 @@
+order_id,order_date,product,category,state,quantity,unit_price
+1001,2026-01-05,Laptop,Electronics,NJ,2,850.00
+1002,2026-01-06,Monitor,Electronics,NY,3,250.00
+1003,2026-01-07,Office Chair,Furniture,PA,4,180.00
+1004,2026-01-08,Keyboard,Electronics,TX,5,65.00
+1005,2026-01-09,Desk,Furniture,NJ,2,320.00
+1006,2026-01-10,Mouse,Electronics,CA,10,35.00
+1007,2026-01-11,Laptop,Electronics,TX,1,850.00
+1008,2026-01-12,Office Chair,Furniture,NY,3,180.00
+1009,2026-01-13,Monitor,Electronics,NJ,2,250.00
+1010,2026-01-14,Desk,Furniture,PA,1,320.00
