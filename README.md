@@ -17,7 +17,9 @@ to develop **Data Analytics** and **Data Engineering** skills.
 | Language | Python 3.12 |
 | Data Processing | pandas |
 | Version Control | Git, GitHub |
-| Coming soon | PostgreSQL, Jupyter, Matplotlib, Streamlit, Docker, Airflow |
+| Analysis & Visualization | Jupyter, Matplotlib |
+| Coming soon | PostgreSQL, Streamlit, Docker, Airflow |
+
 
 ## 📁 Project Structure
 
@@ -72,14 +74,31 @@ The `data_cleaning.py` script processes raw sales data and:
 | Rejected records | 5 |
 | Clean revenue | $7,370.00 |
 
+
+## 📈 Key Insights
+
+### Revenue peaks in the holiday season
+November and December account for 24.8% of annual revenue.
+
+![Monthly revenue](reports/figures/01_monthly_revenue.png)
+
+### Electronics is the main revenue driver
+![Revenue by category](reports/figures/02_revenue_by_category.png)
+
+### USPS is late on 2 out of 3 deliveries
+FedEx is faster, more reliable, and slightly cheaper.
+
+![Late deliveries by carrier](reports/figures/04_late_deliveries_by_carrier.png)
+
+
 ## 🗺️ Roadmap
 
 - [x] Environment setup and first analysis
 - [x] Business KPIs, aggregations and filters
 - [x] Data cleaning and data quality
 - [x] Version control with Git and GitHub
-- [ ] Exploratory data analysis with Jupyter
-- [ ] Data visualization
+- [x] Exploratory data analysis with Jupyter
+- [x] Data visualization
 - [ ] PostgreSQL and SQL
 - [ ] Python + PostgreSQL integration
 - [ ] Dashboard with Streamlit
