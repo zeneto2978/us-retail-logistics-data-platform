@@ -12,4 +12,4 @@ with engine.connect() as conn:
 print("--- CONNECTION TEST ---")
 print(f"Connected to: {version[:16]}")
 print(f"Orders in raw.orders: {total:,}")
-print("COnnection OK!")
+print("Connection OK!")

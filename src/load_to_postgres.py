@@ -32,7 +32,7 @@ carrier_performance = (
 carrier_performance["late_rate_pct"] = carrier_performance["late_rate_pct"] * 100
 carrier_performance = carrier_performance.round(2)
 
-print("\n --- CARRIER PERMORMANCE (calculated in pandas) ---")
+print("\n --- CARRIER PERFORMANCE (calculated in pandas) ---")
 print(carrier_performance)
 
 
