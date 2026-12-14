@@ -108,3 +108,7 @@ FedEx is faster, more reliable, and slightly cheaper.
 
 **Jose Mota Neto** – Aspiring Data Engineer
 [LinkedIn](https://linkedin.com/in/josemota-java) • [GitHub](https://github.com/zeneto2978)
+
+
+
+This project uses synthetic data for educational and demonstration purposes. Results do not reflect the actual performance of any company or shipping carrier.
