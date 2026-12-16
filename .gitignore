@@ -16,3 +16,7 @@ data/processed/*.csv
 
 # Jupyter checkpoints
 .ipynb_checkpoints/
+
+# DuckDB database files
+*.duckdb
+*.duckdb.wal
